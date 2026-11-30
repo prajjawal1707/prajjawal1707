@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/prajjawal-mishra-792032330/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://morph-ai-era.online">
+  <a href="https://morph-ai-backend-frontend.onrender.com">
     <img src="https://img.shields.io/badge/Live_Project-Morph--AI--Era-38BDF8?style=flat-square&logo=googlechrome&logoColor=white" alt="Morph-AI-Era" />
   </a>
 </p>
